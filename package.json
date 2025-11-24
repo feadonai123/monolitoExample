@@ -1,0 +1,10 @@
+{
+  "name": "monolito-modular-exemplo",
+  "version": "0.1.0",
+  "description": "Exemplo simples de monólito modular com dois módulos e comunicação via façade.",
+  "type": "module",
+  "scripts": {
+    "moduleA:server": "node modules/moduleA/server.js"
+  }
+}
+
